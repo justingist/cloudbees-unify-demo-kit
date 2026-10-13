@@ -4,7 +4,7 @@ orders-api configuration.
 NOTE (demo): this file intentionally contains a hardcoded credential so that
 CloudBees Unify's automatic security scanning flags a finding in the
 component's Security tab. Do NOT hardcode secrets in real code — load them
-from a secrets manager or environment variables.
+from a secrets manager or environment variables. uh ohhhhh
 """
 
 DB_HOST = "db.internal.example.com"
